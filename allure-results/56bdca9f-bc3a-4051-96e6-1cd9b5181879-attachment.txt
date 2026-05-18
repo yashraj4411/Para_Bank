@@ -1,1 +1,0 @@
-ParaBank home page load time: 4470 ms
